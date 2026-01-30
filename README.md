@@ -1,17 +1,22 @@
 # Cat vs Dog Classifier
 
-This project classifies images as cat or dog.
+This project classifies images as cat or dog using Python and TensorFlow.
 
 ## Tech
 - Python
-- TensorFlow / Keras
+- TensorFlow
 - TensorFlow Datasets
 
+## Project Files
+- `cat.py` → Python script for classifier
+- `catdog.ipynb` → Notebook version (optional)
+- `data/` → folder for images
+
 ## Steps
-- Loaded and normalized images
-- Built a CNN model
-- Trained and evaluated model
-- Saved the model as `cat_vs_dog_model.keras`
+1. Load dataset
+2. Preprocess images
+3. Build and train CNN model
+4. Evaluate model
 
 ## Result
-Model achieves good accuracy on test images.s
+Classifier predicts cat or dog images with good accuracy.
